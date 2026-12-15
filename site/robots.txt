@@ -1,2 +1,3 @@
 User-agent: *
 Disallow:
+Sitemap: https://utility-factory.netlify.app/sitemap.xml
